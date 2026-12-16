@@ -1,0 +1,1 @@
+# ADK writes conversations.db here after the first persisted conversation event.

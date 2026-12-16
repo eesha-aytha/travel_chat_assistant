@@ -1,0 +1,2 @@
+# Google Agent Development Kit; includes the Python `adk` CLI.
+google-adk>=1.22.0

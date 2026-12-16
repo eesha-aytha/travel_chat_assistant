@@ -1,0 +1,17 @@
+# Secrets and local environment
+.env
+**/.env
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ADK development artifacts
+.adk/
+
+# Local conversation databases and backups (these may contain private chats)
+data/*.db
+data/*.db-*
+backups/*.db
+backups/*.db-*
